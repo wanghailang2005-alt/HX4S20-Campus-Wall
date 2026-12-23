@@ -1,0 +1,9 @@
+__pycache__/
+sim/*.vvp
+sim/*.ppm
+sim/*.hex
+*.bit
+*_Runs/
+*.db
+*.log
+*.logw
