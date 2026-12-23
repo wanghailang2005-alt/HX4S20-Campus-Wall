@@ -78,4 +78,7 @@ Tang Dynasty 布线后：LUT 12651/19600，BRAM9K 48/64，DSP 19/29；建立时�
 
 ## 许可
 
-作者尚未选定开源许可证，在此之前保留所有权利。第三方部分见 THIRD_PARTY_NOTICES.md。
+作者自己编写的部分采用 [MIT 许可证](LICENSE)。以下内容不在其范围内，权利归各自权利人，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)：
+
+- 由开发板厂商例程修改而来的文件中的原始部分
+- 第三方英文字库（另有 MIT 许可）和由宋体渲染的中文点阵
